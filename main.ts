@@ -37,3 +37,4 @@ writeFileSync("/output/" + outputName, kept.join("\n") + "\n", "latin1");
 
 // Revision: backward scan confirmed against the cherry
 // example -- single-occurrence lines are kept, in order.
+// Second look: latin1 round-trip keeps BOM bytes intact.
